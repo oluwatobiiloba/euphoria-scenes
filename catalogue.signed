@@ -1,0 +1,22 @@
+euphoria-scenes-1 /jdIeRLe7S6yUQyYSzCH+Q5NRcUhqhReYkwQ3s1OSt0wZgqliL+Mk/VvD7+EgFP+ykrdkn+sWaNDQ2xqGcmEBA==
+{
+  "scenes" : [
+    {
+      "about" : "A tape unit from a 1970s machine room, with lamps that follow the music.",
+      "author" : "Novacane",
+      "finishes" : [
+        "Pebble",
+        "Blue",
+        "Red",
+        "Mustard"
+      ],
+      "format" : 1,
+      "id" : "reel",
+      "name" : "Mainframe",
+      "pack" : "33f5ba5e76610b3c249d3914ef0bebd61833b920ae0108ea8330205ea8584cad",
+      "preview" : "d7fcf9299e859bf0e2f3832c8e255ce51c14be6519fdab42b3b47985dfe03d33",
+      "size" : 7019150,
+      "version" : 1
+    }
+  ]
+}

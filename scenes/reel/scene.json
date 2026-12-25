@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "reel",
+  "name": "Mainframe",
+  "author": "Novacane",
+  "version": 1,
+  "finishes": ["Pebble", "Blue", "Red", "Mustard"],
+  "sounds": {"press": "key", "skip": ["key", "wind"], "jump": ["key", "wind"]},
+  "standsOnFloor": true,
+  "colours": {"paint": {"day": "#f2efe6", "dusk": "#d6b596", "night": "#8f7d63"}},
+  "buttons": [
+    {"does": "seek", "area": [284, 499.3, 230, 22.4], "depth": -0.035},
+    {"does": "previous", "area": [315.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39},
+    {"does": "playPause", "area": [341.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39},
+    {"does": "next", "area": [367.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39},
+    {"does": "jump", "area": [393.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39, "to": 0},
+    {"does": "volumeDown", "area": [419.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39},
+    {"does": "volumeUp", "area": [445.5, 115.3, 21, 15.8], "radius": 2.2, "depth": 0.39}
+  ],
+  "parts": [
+    {"type": "label", "at": [246, 334, 50], "hole": 12, "depth": 0.172},
+    {"type": "reel", "at": [538, 334, 37], "depth": 0.145},
+    {"type": "lamp", "frame": [307.5, 60, 37, 32], "depth": 0.44, "draw": [{"glow": [307.5, 60, 37, 32], "radius": 10, "stops": [[0, "#fff3d0@0.5"], [1, "#fff3d0@0"]]}, {"fill": [315.5, 68, 21, 16], "radius": 2.4, "colour": "#fff3d0@0.8"}]},
+    {"type": "pulse", "frame": [333.5, 60, 37, 32], "depth": 0.44, "band": 1, "draw": [{"glow": [333.5, 60, 37, 32], "radius": 10, "stops": [[0, "#4dffe0@0.5"], [1, "#4dffe0@0"]]}, {"fill": [341.5, 68, 21, 16], "radius": 2.4, "colour": "#4dffe0@0.8"}]},
+    {"type": "pulse", "frame": [359.5, 60, 37, 32], "depth": 0.44, "band": 4, "draw": [{"glow": [359.5, 60, 37, 32], "radius": 10, "stops": [[0, "#ff6a4a@0.5"], [1, "#ff6a4a@0"]]}, {"fill": [367.5, 68, 21, 16], "radius": 2.4, "colour": "#ff6a4a@0.8"}]},
+    {"type": "pulse", "frame": [385.5, 60, 37, 32], "depth": 0.44, "band": 7, "draw": [{"glow": [385.5, 60, 37, 32], "radius": 10, "stops": [[0, "#4dffe0@0.5"], [1, "#4dffe0@0"]]}, {"fill": [393.5, 68, 21, 16], "radius": 2.4, "colour": "#4dffe0@0.8"}]},
+    {"type": "pulse", "frame": [411.5, 60, 37, 32], "depth": 0.44, "band": 10, "draw": [{"glow": [411.5, 60, 37, 32], "radius": 10, "stops": [[0, "#ff6a4a@0.5"], [1, "#ff6a4a@0"]]}, {"fill": [419.5, 68, 21, 16], "radius": 2.4, "colour": "#ff6a4a@0.8"}]},
+    {"type": "pulse", "frame": [437.5, 60, 37, 32], "depth": 0.44, "band": 13, "draw": [{"glow": [437.5, 60, 37, 32], "radius": 10, "stops": [[0, "#ff4a3a@0.5"], [1, "#ff4a3a@0"]]}, {"fill": [445.5, 68, 21, 16], "radius": 2.4, "colour": "#ff4a3a@0.8"}]},
+    {"type": "lamp", "frame": [334.5, 108.3, 35, 29.8], "depth": 0.39, "draw": [{"glow": [334.5, 108.3, 35, 29.8], "radius": 9, "stops": [[0, "#5dff9a@0.45"], [1, "#5dff9a@0"]]}, {"fill": [341.5, 115.3, 21, 15.8], "radius": 2.2, "colour": "#5dff9a@0.5"}]},
+    {"type": "pulse", "frame": [233, 36, 68, 68], "depth": 0.45, "draw": [{"glow": [233, 36, 68, 68], "radius": 34, "stops": [[0, "#ffd0b0"], [0.3, "#ff3a1a"], [0.56, "#ff2000@0.5"], [1, "#ff2000@0"]]}]},
+    {"type": "display", "frame": [500, 62, 48, 25], "depth": 0.462, "draw": [{"text": "{minuteTens}", "at": [507, 80.2], "size": 15, "font": "printBold", "colour": "paint", "align": "centre"}, {"text": "{minuteOnes}", "at": [518, 80.2], "size": 15, "font": "printBold", "colour": "paint", "align": "centre"}, {"text": "{secondTens}", "at": [529, 80.2], "size": 15, "font": "printBold", "colour": "#17171a", "align": "centre"}, {"text": "{secondOnes}", "at": [540, 80.2], "size": 15, "font": "printBold", "colour": "#17171a", "align": "centre"}]},
+    {"type": "display", "frame": [282, 475, 234, 33], "depth": -0.034, "draw": [{"text": "{title:26}", "at": [285, 492], "size": 21, "font": "display", "colour": "#1f2126"}, {"text": "{artist:34}", "at": [285, 505.5], "size": 15, "font": "display", "colour": "#1f2126@0.75"}]},
+    {"type": "bar", "frame": [284, 509.3, 230, 2.4], "depth": -0.035, "colour": "#d4312c"}
+  ]
+}
