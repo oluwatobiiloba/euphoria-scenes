@@ -1,6 +1,23 @@
-euphoria-scenes-1 34stlbOe6FG9xTTTgs6V3CRuoTf1w2yKoERuQwyzPdoUscmQn6KxnvnlVn8CmtbYPosRsYwTYYsE9oBIq8FkDg==
+euphoria-scenes-1 x7b7SZdyW/Q+fVeSg5vQ6dx0zH6moZ2LM6T3R+MLfLJxHEylL2OuD7EIX5p3x66roAg1u92Qb+DXJWe4vgCjBQ==
 {
   "scenes" : [
+    {
+      "about" : "A jukebox in a 1950s diner. Its tubes fill with light as the bass plays.",
+      "author" : "Novacane",
+      "finishes" : [
+        "Cherry",
+        "Mint",
+        "Midnight",
+        "Ivory"
+      ],
+      "format" : 1,
+      "id" : "juke",
+      "name" : "Jukebox",
+      "pack" : "7b99b69975b2972dae4ea4fabfe2544e389bf0cb82e4e182f3e28ee61dcb3908",
+      "preview" : "ff3e5ccf4a774acbc2afbc911fa64c4007d2b7a310af056d2ca3368d35340dae",
+      "size" : 10344109,
+      "version" : 1
+    },
     {
       "about" : "An upright record player in a sunny room. The arm crosses the record as the song plays.",
       "author" : "Novacane",

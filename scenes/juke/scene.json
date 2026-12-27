@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "juke",
+  "name": "Jukebox",
+  "author": "Novacane",
+  "version": 1,
+  "finishes": ["Cherry", "Mint", "Midnight", "Ivory"],
+  "sounds": {"press": "button", "play": ["button", "needleDown"], "pause": ["button", "needleUp"], "skip": ["button", "wind", "needleDown"]},
+  "standsOnFloor": true,
+  "colours": {
+    "low": ["#ff3a1a", "#ff3f96", "#2f6bff", "#1fd06e"],
+    "middle": ["#ff7a1e", "#ff7d66", "#9a48ff", "#a8ea3a"],
+    "high": ["#ffc24a", "#ffd257", "#ff5cc4", "#ffca45"],
+    "cloth": ["#ff5a1e", "#ff6a8a", "#6a4dff", "#ffb03a"]
+  },
+  "buttons": [
+    {"does": "seek", "area": [238, 353, 324, 41], "depth": -0.088},
+    {"does": "volumeDown", "area": [248, 409, 38, 35], "radius": 5, "depth": -0.16},
+    {"does": "previous", "area": [292, 409, 52, 35], "radius": 5, "depth": -0.16},
+    {"does": "playPause", "area": [350, 409, 100, 35], "radius": 5, "depth": -0.16},
+    {"does": "next", "area": [456, 409, 52, 35], "radius": 5, "depth": -0.16},
+    {"does": "volumeUp", "area": [514, 409, 38, 35], "radius": 5, "depth": -0.16}
+  ],
+  "parts": [
+    {"type": "lamp", "frame": [160, 0, 480, 600], "draw": [{"picture": "tube", "area": [160, 0, 480, 600]}, {"blend": "multiply"}, {"gradient": [160, 0, 480, 600], "stops": [[0.09, "high"], [0.27, "middle"], [0.46, "low"], [1, "low"]]}]},
+    {"type": "label", "at": [400, 224, 46], "hole": 16, "depth": 0.32},
+    {"type": "equaliser", "frame": [191.5, 262, 417, 338], "bars": 2, "spacing": 391, "width": 26, "draw": [{"times": 2, "by": [391, 0], "draw": [{"fill": [191.5, 262, 26, 338], "colour": "middle@0.3"}, {"fill": [195.5, 262, 18, 338], "colour": "high@0.3"}, {"fill": [199.5, 262, 10, 338], "colour": "#ffffff@0.35"}]}]},
+    {"type": "lamp", "frame": [238, 354, 324, 39], "depth": -0.088, "draw": [{"glow": [238, 334, 324, 79], "stops": [[0, "#ffcf7a@0.4"], [1, "#ffae3a@0.1"]]}]},
+    {"type": "display", "frame": [248, 354, 304, 34], "depth": -0.088, "draw": [{"text": "{title:26}", "at": [400, 371], "size": 18, "font": "printBold", "colour": "#4a1408", "align": "centre"}, {"text": "{artist:34}", "at": [400, 384.5], "size": 12, "font": "print", "colour": "#6e2a14", "align": "centre"}]},
+    {"type": "bar", "frame": [250, 388.6, 300, 2], "depth": -0.088, "colour": "#b3261e"},
+    {"type": "pulse", "frame": [238, 512, 324, 88], "depth": -0.056, "draw": [{"times": 10, "by": [33, 0], "draw": [{"gradient": [240.5, 512, 22, 88], "stops": [[0, "cloth@0"], [1, "cloth@0.85"]]}]}]}
+  ]
+}
