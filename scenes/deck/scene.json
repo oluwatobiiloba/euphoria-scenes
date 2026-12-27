@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "deck",
+  "name": "Turntable",
+  "author": "Novacane",
+  "version": 1,
+  "finishes": ["Chalk", "Charcoal", "Tomato", "Petrol"],
+  "sounds": {"press": "button", "play": ["button", "needleDown"], "pause": ["button", "needleUp"], "skip": ["needleUp", "needleDown"], "jump": ["needleUp", "needleDown"], "tune": ["needleDown"]},
+  "standsOnFurniture": true,
+  "colours": {
+    "shade": {"day": "#000000@0", "dusk": "#5a2408@0.3", "night": "#2e1606@0.6"}
+  },
+  "buttons": [
+    {"does": "positionKnob", "round": [342, 236, 182], "depth": -0.086},
+    {"does": "seek", "area": [156, 433, 372, 28], "depth": 0.022},
+    {"does": "playPause", "round": [597, 262, 29], "depth": -0.09},
+    {"does": "previous", "round": [571, 321, 20], "depth": -0.065},
+    {"does": "next", "round": [623, 321, 20], "depth": -0.065},
+    {"does": "volumeKnob", "round": [597, 393, 33], "depth": -0.2}
+  ],
+  "parts": [
+    {"type": "label", "at": [342, 236, 61.5], "hole": 15, "depth": -0.092},
+    {"type": "display", "frame": [156, 433, 372, 28], "depth": 0.022, "draw": [{"text": "{title:22}", "at": [164, 451.5], "size": 20, "font": "display", "colour": "#ffc27a", "glowing": true}, {"text": "{artist:18}", "at": [520, 451.5], "size": 18, "font": "display", "colour": "#d98f4a", "align": "right", "glowing": true}]},
+    {"type": "bar", "frame": [164, 455.6, 356, 1.8], "depth": 0.022, "colour": "#ff7a3a"},
+    {"type": "lamp", "frame": [583, 198, 28, 28], "depth": 0.02, "draw": [{"glow": [583, 198, 28, 28], "radius": 14, "stops": [[0, "#ffe0d0"], [0.16, "#ff4a2a"], [0.32, "#ff2a10@0.4"], [1, "#ff2000@0"]]}]},
+    {"type": "knob", "turns": "volume", "at": [597, 393, 29], "depth": -0.225, "draw": [{"mark": [597, 393], "radius": 22, "length": 10}]},
+    {"type": "hand", "at": [594, 98, 312], "depth": -0.34, "from": -9.8, "to": 10, "draw": [{"picture": "arm", "area": [400, 30, 250, 330]}, {"blend": "sourceAtop"}, {"fill": [400, 30, 250, 330], "colour": "shade"}]}
+  ]
+}

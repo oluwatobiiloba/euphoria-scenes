@@ -1,6 +1,40 @@
-euphoria-scenes-1 /jdIeRLe7S6yUQyYSzCH+Q5NRcUhqhReYkwQ3s1OSt0wZgqliL+Mk/VvD7+EgFP+ykrdkn+sWaNDQ2xqGcmEBA==
+euphoria-scenes-1 34stlbOe6FG9xTTTgs6V3CRuoTf1w2yKoERuQwyzPdoUscmQn6KxnvnlVn8CmtbYPosRsYwTYYsE9oBIq8FkDg==
 {
   "scenes" : [
+    {
+      "about" : "An upright record player in a sunny room. The arm crosses the record as the song plays.",
+      "author" : "Novacane",
+      "finishes" : [
+        "Chalk",
+        "Charcoal",
+        "Tomato",
+        "Petrol"
+      ],
+      "format" : 1,
+      "id" : "deck",
+      "name" : "Turntable",
+      "pack" : "b224ce5591452f2fc2f6c7c2e78fb93caf8cf9a6008772ce26d20bae806aacb3",
+      "preview" : "5f13ea96202b5f0a6ef2df1e3bce371c232584aeb64345a85a67fe4e5889f715",
+      "size" : 3811155,
+      "version" : 1
+    },
+    {
+      "about" : "A sampler in a home studio. Its sixteen pads light up with the sound, and jump through the song.",
+      "author" : "Novacane",
+      "finishes" : [
+        "Putty",
+        "Graphite",
+        "Lagoon",
+        "Coral"
+      ],
+      "format" : 1,
+      "id" : "pads",
+      "name" : "Beat Machine",
+      "pack" : "be3b79af52de52ecece7b1660a780a2616658de941eb407c1fe997f1869c3bed",
+      "preview" : "cf04c8f9a726845a40d01740b89572ff26bdbe5e647c5d1f1054c6ab7935f0e5",
+      "size" : 5342924,
+      "version" : 1
+    },
     {
       "about" : "A tape unit from a 1970s machine room, with lamps that follow the music.",
       "author" : "Novacane",
